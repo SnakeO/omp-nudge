@@ -1,0 +1,11 @@
+{
+  "name": "omp-nudge",
+  "version": "0.1.0",
+  "description": "Give an idle Oh My Pi agent one more turn when TypeSafe Jev detects an unfinished next step.",
+  "repository": "github:SnakeO/omp-nudge",
+  "type": "module",
+  "main": "./index.js",
+  "files": ["index.js"],
+  "omp": { "extensions": ["./index.js"] },
+  "scripts": { "test": "bun test test/" }
+}
