@@ -21,6 +21,8 @@ omp plugin list
 
 Start a new OMP session and enter `/nudge status`. The local installation links this checkout, so keep it in place. To try it without installing globally, run `omp -e ./index.js` from the checkout instead. Use one loading method at a time.
 
+When OMP delivers a nudge, the terminal shows **Nudge sent: continuing unfinished work.** Checks that do not trigger a continuation stay silent.
+
 ## Commands
 
 | Command | Effect |
